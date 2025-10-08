@@ -15,4 +15,28 @@ public class Planet {
         this.type = type;
         this.distanceFromErth = distanceFromErth;
     }
+
+    public String getName() {
+        return name;
+    }
+
+    public int getSize() {
+        return size;
+    }
+
+    public double getDistanceToStar() {
+        return distanceToStar;
+    }
+
+    public int getAverageTemperature() {
+        return averageTemperature;
+    }
+
+    public PlanetType getType() {
+        return type;
+    }
+
+    public double getDistanceFromErth() {
+        return distanceFromErth;
+    }
 }
